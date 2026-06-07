@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>PBT_08 Output Preview</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;background:#f5f7fb;color:#111;margin:0;padding:20px;}h1{font-size:1.6rem;margin-bottom:1rem;}h2{font-size:1.2rem;color:#2563eb;}pre{background:#0f172a;color:#e2e8f0;padding:16px;border-radius:12px;overflow:auto;max-height:500px;font-size:0.85rem;}section{margin-bottom:24px;}</style>
+</head>
+<body>
+<h1>PBT_08 Script Outputs</h1>
+<section>
+<h2>basics</h2>
+<pre>=== Phần A1: Function Declaration vs Expression vs Arrow ===
+Declaration: { thue: 1500000, thuc_nhan: 13500000 }
+Expression: { thue: 1500000, thuc_nhan: 13500000 }
+Arrow: { thue: 1500000, thuc_nhan: 13500000 }
+
+=== Phần A2: Closure Example ===
+1
+2
+3
+2
+2
+
+=== Phần A3: Array Methods ===
+1. Số chẵn: [ 2, 4, 6, 8, 10 ]
+2. Nhân 3: [
+   3,  6,  9, 12, 15,
+  18, 21, 24, 27, 30
+]
+3. Tổng: 55
+4. Số &gt; 7: 8
+5. Có &gt; 10: false
+6. Tất cả &gt; 0: true
+7. Chẵn/lẻ: [
+  'Số 1 là lẻ',
+  'Số 2 là chẵn',
+  'Số 3 là lẻ',
+  'Số 4 là chẵn',
+  'Số 5 là lẻ',
+  'Số 6 là chẵn',
+  'Số 7 là lẻ',
+  'Số 8 là chẵn',
+  'Số 9 là lẻ',
+  'Số 10 là chẵn'
+]
+8. Đảo ngược: [
+  10, 9, 8, 7, 6,
+   5, 4, 3, 2, 1
+]
+
+=== Phần A4: Destructuring &amp; Spread ===
+Destructuring: iPhone 16 25990000 8 Titan
+Updated price: 23990000
+Sale: true
+Original price (không đổi): 25990000
+Original specs.ram (thay đổi vì shallow copy): 16
+</pre>
+</section>
+<section>
+<h2>product_manager</h2>
+<pre>=== IN-STOCK PRODUCTS ===
+9 products
+
+=== PHONES 15-25 TRIỆU ===
+[
+  {
+    id: 5,
+    name: 'Samsung S24',
+    price: 22990000,
+    category: 'phone',
+    stock: 20,
+    rating: 4.4
+  },
+  {
+    id: 9,
+    name: 'Pixel 9',
+    price: 19990000,
+    category: 'phone',
+    stock: 12,
+    rating: 4.6
+  }
+]
+
+=== CHEAPEST BY CATEGORY ===
+{
+  phone: {
+    id: 9,
+    name: 'Pixel 9',
+    price: 19990000,
+    category: 'phone',
+    stock: 12,
+    rating: 4.6
+  },
+  laptop: {
+    id: 10,
+    name: 'ThinkPad X1',
+    price: 32990000,
+    category: 'laptop',
+    stock: 3,
+    rating: 4.5
+  },
+  accessory: {
+    id: 7,
+    name: 'Galaxy Buds',
+    price: 3490000,
+    category: 'accessory',
+    stock: 100,
+    rating: 4.1
+  },
+  tablet: {
+    id: 8,
+    name: 'Xiaomi Pad 6',
+    price: 7990000,
+    category: 'tablet',
+    stock: 25,
+    rating: 4.2
+  }
+}
+
+=== TOTAL INVENTORY VALUE ===
+2.634.620.000đ
+
+=== AVERAGE RATING ===
+4.5
+
+=== SEARCH "PHONE" ===
+[
+  {
+    id: 1,
+    name: 'iPhone 16',
+    price: 25990000,
+    category: 'phone',
+    stock: 15,
+    rating: 4.5
+  }
+]
+</pre>
+</section>
+<section>
+<h2>shopping_cart</h2>
+<pre>=== TEST SHOPPING CART ===
+
+Sau thêm hàng:
+┌──────────────────────────────────────────┐
+│ # │ Sản phẩm       │ SL │ Đơn giá   │ Tổng       │
+├──────────────────────────────────────────┤
+│ 1 │ iPhone 16     │ 2 │ 25.990.000  │ 51.980.000  │
+│ 2 │ AirPods Pro   │ 2 │  6.990.000  │ 13.980.000  │
+├──────────────────────────────────────────┤
+│ Tổng cộng:                    65.960.000đ │
+│ THANH TOÁN:                   65.960.000đ │
+└──────────────────────────────────────────┘
+
+--- Áp dụng SALE10 ---
+Áp dụng mã SALE10
+┌──────────────────────────────────────────┐
+│ # │ Sản phẩm       │ SL │ Đơn giá   │ Tổng       │
+├──────────────────────────────────────────┤
+│ 1 │ iPhone 16     │ 2 │ 25.990.000  │ 51.980.000  │
+│ 2 │ AirPods Pro   │ 2 │  6.990.000  │ 13.980.000  │
+├──────────────────────────────────────────┤
+│ Tổng cộng:                    65.960.000đ │
+│ Giảm giá:                       6.596.000đ │
+│ THANH TOÁN:                   59.364.000đ │
+└──────────────────────────────────────────┘
+
+Số SP trong giỏ: 4
+
+--- Xóa AirPods Pro ---
+Số SP sau xóa: 2
+┌──────────────────────────────────────────┐
+│ # │ Sản phẩm       │ SL │ Đơn giá   │ Tổng       │
+├──────────────────────────────────────────┤
+│ 1 │ iPhone 16     │ 2 │ 25.990.000  │ 51.980.000  │
+├──────────────────────────────────────────┤
+│ Tổng cộng:                    51.980.000đ │
+│ Giảm giá:                       5.198.000đ │
+│ THANH TOÁN:                   46.782.000đ │
+└──────────────────────────────────────────┘
+</pre>
+</section>
+<section>
+<h2>analysis</h2>
+<pre>=== REFACTOR ===
+
+Old way result:
+[
+  {
+    id: 4,
+    customer: 'Dũng',
+    total: 250000,
+    discount: 25000,
+    finalTotal: 225000
+  },
+  {
+    id: 1,
+    customer: 'An',
+    total: 150000,
+    discount: 15000,
+    finalTotal: 135000
+  }
+]
+
+New way result:
+[
+  {
+    id: 4,
+    customer: 'Dũng',
+    status: 'completed',
+    total: 250000,
+    discount: 25000,
+    finalTotal: 225000
+  },
+  {
+    id: 1,
+    customer: 'An',
+    status: 'completed',
+    total: 150000,
+    discount: 15000,
+    finalTotal: 135000
+  }
+]
+
+=== MINI ARRAY ===
+
+map([1,2,3], x =&gt; x * 2): [ 2, 4, 6 ]
+filter([1,2,3,4], x =&gt; x &gt; 2): [ 3, 4 ]
+reduce([1,2,3,4], (a,b) =&gt; a+b, 0): 10
+</pre>
+</section>
+</body>
+</html>
